@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK Council Nomination Form - Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .download-section {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 2px dashed #3498db;
+        }
+
+        .download-icon {
+            font-size: 4em;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 20px 40px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1.2em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .download-btn:hover {
+            background: linear-gradient(135deg, #2980b9, #1f4e79);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.4);
+        }
+
+        .instructions {
+            background: #e8f4fd;
+            border: 1px solid #bee5eb;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .instructions h2 {
+            color: #0c5460;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .instructions ol {
+            color: #0c5460;
+            margin-left: 20px;
+            font-size: 1.1em;
+        }
+
+        .instructions li {
+            margin-bottom: 15px;
+            padding-left: 10px;
+        }
+
+        .email-section {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .email-section h3 {
+            color: #856404;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .email-address {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #856404;
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: inline-block;
+            margin: 10px 0;
+            border: 2px solid #ffeaa7;
+        }
+
+        .send-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #27ae60, #229954);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .send-btn:hover {
+            background: linear-gradient(135deg, #229954, #1e8449);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4);
+        }
+
+        .note {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .note h4 {
+            color: #0c5460;
+            margin-bottom: 10px;
+        }
+
+        .note p {
+            color: #0c5460;
+            margin: 0;
+        }
+
+        .file-info {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+        }
+
+        .file-info h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .file-info p {
+            color: #555;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .download-btn {
+                padding: 15px 30px;
+                font-size: 1.1em;
+            }
+            
+            .email-address {
+                font-size: 1.2em;
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>TASK Council Nomination Form</h1>
+            <p>The Actuarial Society of Kenya</p>
+        </div>
+
+        <div class="content">
+            <div class="file-info">
+                <h4>📄 Nomination Form</h4>
+                <p><strong>File:</strong> TASK Council Nomination Form.pdf</p>
+                <p><strong>Format:</strong> PDF Document</p>
+                <p><strong>Size:</strong> Fillable Form</p>
+            </div>
+
+            <div class="download-section">
+                <div class="download-icon">📥</div>
+                <h2>Download the Nomination Form</h2>
+                <p style="margin-bottom: 25px; font-size: 1.1em; color: #555;">
+                    Click the button below to download the official TASK Council Nomination Form
+                </p>
+                <a href="TASK Council Nomination Form.pdf" download class="download-btn">
+                    📄 Download PDF Form
+                </a>
+            </div>
+
+            <div class="instructions">
+                <h2>📋 How to Complete and Submit</h2>
+                <ol>
+                    <li><strong>Download the PDF form</strong> using the button above</li>
+                    <li><strong>Open the PDF</strong> in Adobe Reader or any PDF viewer that supports form filling</li>
+                    <li><strong>Fill out all required fields</strong> in the form completely and accurately</li>
+                    <li><strong>Save the completed form</strong> to your computer</li>
+                    <li><strong>Send the filled form</strong> to the Secretariat email address below</li>
+                    <li><strong>Include your name and position</strong> you're nominating for in the email subject</li>
+                </ol>
+            </div>
+
+            <div class="email-section">
+                <h3>📧 Submit Your Completed Form</h3>
+                <p>Send your filled nomination form to:</p>
+                <div class="email-address">secretariat@actuarieskenya.or.ke</div>
+                <br>
+                <a href="mailto:secretariat@actuarieskenya.or.ke?subject=TASK Council Nomination Form" class="send-btn">
+                    📤 Open Email Client
+                </a>
+            </div>
+
+            <div class="note">
+                <h4>⚠️ Important Notes</h4>
+                <p>Please ensure all information is accurate and complete. Incomplete forms may not be considered for nomination.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Track download clicks
+        document.querySelector('.download-btn').addEventListener('click', function() {
+            // Optional: Add analytics or tracking here
+            console.log('PDF download initiated');
+        });
+
+        // Handle email button click
+        document.querySelector('.send-btn').addEventListener('click', function(e) {
+            // Optional: Add confirmation or tracking here
+            console.log('Email client opened');
+        });
+
+        // Check if PDF exists and show appropriate message
+        window.addEventListener('load', function() {
+            // This is a simple check - in a real scenario, you might want to verify the file exists
+            const downloadBtn = document.querySelector('.download-btn');
+            downloadBtn.addEventListener('error', function() {
+                alert('PDF file not found. Please contact the administrator.');
+            });
+        });
+    </script>
+</body>
+</html>
